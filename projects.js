@@ -31,7 +31,7 @@ const projects = [
     metric: '29.81%',
     metricEs: 'tasa de ocupación',
     metricEn: 'occupancy rate',
-    image: 'https://raw.githubusercontent.com/isabelpardomorales/airline-commercial-analytics/HEAD/airline_dashboard.webp',
+    image: 'airline_dashboard.png',
     url: 'https://github.com/isabelpardomorales/airline-commercial-analytics',
     skills: ['SQL Server', 'Excel', 'Power BI', 'KPIs']
   },
